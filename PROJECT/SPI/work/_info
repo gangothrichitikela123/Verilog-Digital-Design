@@ -1,0 +1,55 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/DELL/OneDrive/Attachments/Desktop/verilog/PROJECT/SPI
+vspi_cntrl
+Z1 !s110 1792907380
+!i10b 1
+!s100 DnW_V=<U?za>b`gU]zl7U1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IiEiioKO_aJGbLCgkhQRX00
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1792905575
+8spi_cntrl.v
+Fspi_cntrl.v
+!i122 8
+L0 1 48
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1792907380.000000
+!s107 spi_cntrl.v|spi_cntrl_tb.v|
+Z6 !s90 -reportprogress|300|spi_cntrl_tb.v|
+!i113 1
+Z7 tCvgOpt 0
+vtb
+R1
+!i10b 1
+!s100 <hI1cB<K>jW]km7zkD5023
+R2
+ISV<IgFazZ:GV_eQz1i9?43
+R3
+R0
+w1792907279
+8spi_cntrl_tb.v
+Fspi_cntrl_tb.v
+!i122 8
+L0 2 66
+R4
+r1
+!s85 0
+31
+R5
+Z8 !s107 spi_cntrl.v|spi_cntrl_tb.v|
+R6
+!i113 1
+R7

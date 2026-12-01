@@ -1,0 +1,77 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/DELL/OneDrive/Attachments/Desktop/verilog/PROJECT/FIFO
+vasyn_fifo
+Z1 !s110 1791439156
+!i10b 1
+!s100 JFV]mPWY:VM`1Q@kDSX=f2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IghH8eWK2JR_;oifYHc4U>1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1791371009
+8asyn_fifo.v
+Fasyn_fifo.v
+!i122 76
+L0 1 80
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1791439156.000000
+!s107 asyn_fifo.v|asyn_fifo_tb.v|
+Z6 !s90 -reportprogress|300|asyn_fifo_tb.v|
+!i113 1
+Z7 tCvgOpt 0
+vsyn_fifo
+!s110 1791191452
+!i10b 1
+!s100 m57ScFYVHlmE>PIj6K`m@3
+R2
+ImdafciK;W8PCJ^:RhQe>:0
+R3
+R0
+w1790961190
+8syn_fifo.v
+Fsyn_fifo.v
+!i122 46
+L0 1 62
+R4
+r1
+!s85 0
+31
+!s108 1791191452.000000
+!s107 syn_fifo.v|syn_tb.v|
+!s90 -reportprogress|300|syn_tb.v|
+!i113 1
+R7
+vtb
+R1
+!i10b 1
+!s100 XG3D6MbzbeYAQZGajmE<g0
+R2
+IYo888>me[FbYnYHD>[IAc1
+R3
+R0
+w1791374820
+8asyn_fifo_tb.v
+Fasyn_fifo_tb.v
+!i122 76
+L0 2 86
+R4
+r1
+!s85 0
+31
+R5
+Z8 !s107 asyn_fifo.v|asyn_fifo_tb.v|
+R6
+!i113 1
+R7
